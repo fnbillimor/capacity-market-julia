@@ -1,0 +1,10 @@
+Metric,Value,Unit
+Status,OPTIMAL,
+Total cleared capacity,1185.71,accredited MW
+Capacity on flat segment,900.0,accredited MW
+Capacity on sloped segment,285.71,accredited MW
+Marginal clearing price,178.57,000 USD/accredited-MW-year
+Dual price check,178.57,000 USD/accredited-MW-year
+Marginal price setter,Battery_3,
+Demand benefit,286224.38,000 USD
+Offer-cost welfare,150251.22,000 USD

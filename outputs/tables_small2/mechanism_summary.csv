@@ -1,0 +1,6 @@
+Mechanism,Cleared_Accredited_MW,Demand_Benefit,Resource_Payments,Total_System_Value_Benefits_Minus_Payments,Notes
+Pay-as-clear,1177.52,289873.48,157451.95,132421.53,Uniform clearing price paid per accredited MW.
+Pay-as-clear w/ strategic rebidding by price setter,1131.43,282116.31,229518.52,52597.78,Base marginal price setter strategically chooses its best pay-as-clear offer.
+"Pay-as-bid (naive, no strategic)",1177.52,289873.48,125597.45,164276.03,Accepted resources are paid their submitted nameplate offers.
+Pay-as-bid (strategic; all bidders rebid to marginal price),1177.52,289873.46,157451.93,132421.53,All bidders rebid to the base marginal accredited price on a nameplate-equivalent basis.
+VCG,1177.52,289873.48,259205.54,30667.95,Clarke-pivot payments from externality calculation under truthful offers.
