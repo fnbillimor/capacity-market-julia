@@ -4,7 +4,7 @@ using DataFrames
 using CSV
 using Plots
 
-include("inputs.jl")
+include("inputs_small.jl")
 include("market_functions.jl")
 include("mechanism_functions.jl")
 include("results_functions.jl")
